@@ -48,7 +48,7 @@ function App() {
     return (
         <div className="app-container">
             <div className="weather-header">
-                <h1>Weather App</h1>
+                <h1>Weather App v2.0</h1>
                 <p>Check the weather in your city</p>
             </div>
 
